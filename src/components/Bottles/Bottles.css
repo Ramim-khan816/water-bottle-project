@@ -1,0 +1,9 @@
+.bottles-card{
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+
+object-fit: cover;
+gap: 30px;
+margin: 0 auto;
+    
+}
